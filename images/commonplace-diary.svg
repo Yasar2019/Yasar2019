@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Commonplace Diary</title>
+<desc id="desc">Some thoughts deserve more than a scroll. An open journal for thoughts, stories, and poetry. Read a story. Leave a thought.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#142F2B"/><stop offset="1" stop-color="#244D42"/></linearGradient>
+  <pattern id="lines" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 25.5H26" stroke="#D7C5A3" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="440" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="440" rx="24" fill="url(#lines)"/>
+<circle cx="1120" cy="55" r="190" fill="#E9C78F" opacity=".05"/>
+<circle cx="1130" cy="55" r="135" fill="none" stroke="#E9C78F" stroke-opacity=".14"/>
+<path d="M862 101q66-25 129 0v218q-63-25-129 0z" fill="#F4EBDD"/>
+<path d="M991 101q63-25 129 0v218q-66-25-129 0z" fill="#E6D9C3"/>
+<path d="M991 104v212" stroke="#B5A58C" stroke-width="2"/>
+<g stroke="#A6947C" stroke-width="2" opacity=".55">
+<path d="M881 139q45-12 91 0M881 166q45-12 91 0M881 193q45-12 91 0M881 220q45-12 91 0M881 247q45-12 91 0"/>
+<path d="M1010 139q45-12 91 0M1010 166q45-12 91 0M1010 193q45-12 91 0M1010 220q45-12 91 0"/>
+</g>
+<path d="M1080 84v68l-13-10-13 10V84" fill="#BD735B"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="62" y="70" font-size="15" letter-spacing="4" fill="#E9C78F">A PROJECT BY YASAR NAZZARIAN</text>
+<text x="62" y="135" font-family="Georgia, serif" font-size="51" fill="#FFF5E6">Commonplace Diary</text>
+<text x="62" y="198" font-size="32" fill="#FFF5E6">Some thoughts deserve</text>
+<text x="62" y="241" font-size="32" fill="#FFF5E6">more than a scroll.</text>
+<text x="62" y="287" font-size="19" fill="#C3D1C5">An open journal for thoughts, stories, and poetry.</text>
+<rect x="62" y="320" width="335" height="54" rx="27" fill="#EFD5AA"/>
+<text x="88" y="354" font-size="19" font-weight="700" fill="#16352E">Read a story. Leave a thought.</text>
+<text x="62" y="411" font-size="16" fill="#C3D1C5">commonplacediary.com</text>
+</g>
+</svg>

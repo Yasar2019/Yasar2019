@@ -14,9 +14,31 @@
 
 </div>
 
+## A little space for a thought worth keeping
+
+<div align="center">
+  <a href="https://commonplacediary.com">
+    <img src="./images/commonplace-diary.svg" alt="Commonplace Diary — Some thoughts deserve more than a scroll. Read a story. Leave a thought." width="100%" />
+  </a>
+</div>
+
+I built **[Commonplace Diary](https://commonplacediary.com)** as an open journal for thoughts, personal stories, and poetry. Read something from another life, or leave a small piece of your own. **No posting account. No email address.**
+
+> **Your first entry could be one sentence:**  
+> *What's one small moment you wish you could keep?*
+
+<div align="center">
+
+[![Read the journal](https://img.shields.io/badge/Read_the_journal-Step_inside-F0D7AE?style=for-the-badge&logo=bookstack&logoColor=172B2B)](https://commonplacediary.com)
+[![Leave a thought](https://img.shields.io/badge/Leave_a_thought-Make_it_yours-24574C?style=for-the-badge&logoColor=white)](https://commonplacediary.com)
+
+<sub>Entries are public. Share only what you're comfortable making public.</sub>
+
+</div>
+
 ## About me
 
-I'm a **Software Development & Technology Professional** in Montréal, combining software engineering studies with hands-on experience building practical digital solutions.
+I'm a **Software Development & Technology Professional** in Montréal, with a B.Eng. in Software Engineering from ÉTS and hands-on experience building practical digital solutions.
 
 My work spans full-stack applications, data-driven tools, embedded systems, and business technology. I enjoy turning complex requirements into software that is clear, maintainable, and useful to the people who depend on it.
 
@@ -24,7 +46,7 @@ My work spans full-stack applications, data-driven tools, embedded systems, and 
 - Developing microservices and connected-device solutions
 - Creating business applications and dashboards with Microsoft Power Platform
 - Exploring practical AI, automation, and developer tooling
-- Open to internships, collaborative projects, and open-source contributions
+- Open to collaborative projects and open-source contributions
 
 ## 🎯 Current Focus
 
@@ -37,10 +59,53 @@ Build dependable products  →  Make data useful  →  Connect software with the
 - **Connected systems:** ESP32 modules, IoT data collection, and real-time workflows
 - **Applied AI:** practical tools that improve development and knowledge-sharing
 
+## Professional Experience
+
+### Shared Services Canada · Software Support Analyst
+**May 2024 – Present · Montréal, QC**
+
+- Build and support Microsoft Power Platform applications that transform, validate, and present operational data.
+- Design data models and interactive Power BI dashboards for operational reporting and decision support.
+- Investigate application and data issues, document solutions, and turn stakeholder requirements into maintainable improvements.
+
+### Shared Services Canada · Software Intern
+**February 2024 – May 2024 · Montréal, QC**
+
+- Developed data-cleaning, transformation, validation, and visualization workflows for enterprise reporting.
+- Contributed reusable reporting and data-model components in a version-controlled environment.
+
+### Ville de Laval · IT Intern
+**Winter 2023 · Laval, QC**
+
+- Supported the integration of AI-enabled and data-centric tools into municipal information systems.
+- Assisted with application deployment, troubleshooting, and maintenance.
+
+### Delight Canada · Software Developer
+**Summer 2022 · Montréal, QC**
+
+- Developed microservices for IoT data collection and near-real-time operational data flows.
+- Programmed ESP32 sensor devices and extended ERP functionality to connect device data with business workflows.
+
+## Certifications
+
+| Certification | Issuer | Earned |
+| --- | --- | --- |
+| **ITIL 4 Specialist: Create, Deliver and Support** | PeopleCert | — |
+| **ITIL 4 Foundation** | PeopleCert | April 2025 |
+| **Microsoft Certified: Azure AI Fundamentals (AI-900)** | Microsoft | July 2022 |
+| **Artificial Intelligence Foundations: Machine Learning** | LinkedIn Learning | June 2022 |
+
+## Education
+
+- **B.Eng., Software Engineering** · École de technologie supérieure (ÉTS) · 2020 – August 2024
+- **Exchange, Computer Software Engineering** · National Taipei University of Technology · September 2023 – January 2024  
+  Deep learning, computer vision, pattern recognition, and big-data systems.
+
 ## Selected Projects
 
 | Project | What it demonstrates | Technologies |
 | --- | --- | --- |
+| [**Commonplace Diary**](https://commonplacediary.com) | An open journal that brings thoughts, stories, and poetry into a shared reading and writing experience. | React, TypeScript, Cloudflare Workers, D1 |
 | [**myPortfolio**](https://github.com/Yasar2019/myPortfolio) | A personal portfolio presenting projects, experience, and technical capabilities through a modern web experience. | Web development, UI/UX |
 | [**AI Coding Best Practices**](https://github.com/Yasar2019/AI-Coding-BestPractices) | A structured resource for using AI responsibly and effectively across the software-development lifecycle. | AI-assisted development, documentation |
 | [**ETF Pulse Analytics**](https://github.com/Yasar2019/etf-pulse-analytics) | An analytics project for exploring ETFs, portfolio composition, risk, and diversification. | TypeScript, data visualization |
@@ -112,5 +177,5 @@ Other                      12 hrs 11 mins        >------------------------   05.
   <strong>Interested in building something useful together?</strong><br />
   <a href="mailto:yasar20111926@hotmail.com">Send me an email</a> ·
   <a href="https://ca.linkedin.com/in/yasarnazzarian-98">Connect on LinkedIn</a> ·
-  <a href="https://yasar2019.github.io/MyResume/">View my portfolio</a>
+  <a href="https://yasar-nazzarian.com">View my portfolio</a>
 </div>
